@@ -1,4 +1,6 @@
 import { ProjectItem } from './ProjectItem.js';
+// import { ProjectItem as PrjItem } from './ProjectItem.js';
+
 // import { DOMHelper, moveElement } from '../Utility/DOMHelper.js';
 import * as DOMH from '../Utility/DOMHelper.js';
 
